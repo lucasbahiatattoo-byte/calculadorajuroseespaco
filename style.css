@@ -1,0 +1,191 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: #fff;
+    margin: 0;
+    padding: 20px;
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.menu a {
+    color: #00c853;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    background: rgba(255, 255, 255, 0.8); /* Fundo branco com opacidade */
+    padding: 10px 20px; /* Padding para dar forma de botão */
+    border-radius: 8px; /* Bordas arredondadas */
+}
+
+.menu a:hover {
+    background: rgba(255, 255, 255, 1); /* Fundo branco sem opacidade no hover */
+}
+
+/* LAYOUT */
+.layout {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* CALCULADORA */
+.calculadora {
+    background: #1c1c1c;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.calculadora h1 {
+    text-align: center;
+}
+
+/* INPUTS */
+label {
+    display: block;
+    margin-top: 15px;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: none;
+}
+
+/* GRUPOS */
+.taxa-group,
+.tempo-group {
+    display: flex;
+    gap: 10px;
+}
+
+/* BOTÃO */
+button {
+    margin-top: 20px;
+    background: #00c853;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* PARCELAS */
+.parcelas {
+    background: #1c1c1c;
+    padding: 25px;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+.parcelas h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* TABELA */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th, td {
+    border: 1px solid #333;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background: #222;
+}
+
+/* SEO */
+.seo {
+    max-width: 1100px;
+    margin: 50px auto;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* MOBILE */
+@media (max-width: 900px) {
+    .layout {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+.page-center {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.card {
+    background: #1c1c1c;
+    padding: 30px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 420px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+.card-title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.calculadora input,
+.calculadora select,
+.calculadora button {
+    width: 100%;
+}
+
+.row {
+    display: flex;
+    gap: 10px;
+}
+
+.row input {
+    flex: 1;
+}
+
+.row select {
+    width: 150px;
+}
+
+.resumo-final {
+    margin-top: 60px;
+    text-align: center;
+}
+
+.resumo-final h2 {
+    margin: 20px 0;
+    color: #00c853;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+

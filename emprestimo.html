@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Empréstimo Pessoal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="menu">
+    <a href="index.html">Taxa de Juros</a>
+    <a href="emprestimo.html">Empréstimo Pessoal</a>
+    <a href="espaco.html">Espaço</a>
+</nav>
+
+<div class="layout">
+
+    <div class="calculadora">
+        <h1>Calculadora de Empréstimo Pessoal</h1>
+
+        <label>Valor do empréstimo (R$)</label>
+        <input id="valor" type="number">
+
+        <label>Taxa de juros</label>
+        <div class="taxa-group">
+            <input id="taxa" type="number">
+            <select id="periodo">
+                <option value="mes">Ao mês (%)</option>
+                <option value="ano">Ao ano (%)</option>
+            </select>
+        </div>
+
+        <label>Prazo</label>
+        <div class="tempo-group">
+            <input id="prazo" type="number">
+            <select id="tempoTipo">
+                <option value="mes">Meses</option>
+            </select>
+        </div>
+
+        <button onclick="calcularEmprestimo()">Calcular Empréstimo</button>
+
+        <div id="resultado"></div>
+    </div>
+
+    <div class="parcelas">
+        <h2>Parcelas</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Parcela</th>
+                    <th>Valor (R$)</th>
+                    <th>Saldo Devedor (R$)</th>
+                </tr>
+            </thead>
+            <tbody id="tabela"></tbody>
+        </table>
+    </div>
+
+</div>
+
+<section class="seo">
+    <h2>Como funciona o empréstimo pessoal?</h2>
+    <p>
+        O empréstimo pessoal é uma forma de crédito em que o valor
+        é pago em parcelas fixas, normalmente calculadas pelo sistema Price.
+    </p>
+</section>
+    <script src="emprestimo.js"></script>
+
+
+</body>
+</html>

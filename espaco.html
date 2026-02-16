@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Espaço</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="menu">
+    <a href="index.html">Taxa de Juros</a>
+    <a href="emprestimo.html">Empréstimo Pessoal</a>
+    <a href="espaco.html">Espaço</a>
+</nav>
+
+<div class="container">
+    <h1 class="page-title">Calculadora de Espaço</h1>
+</div>
+
+<div class="layout">
+
+    <div class="card">
+    <h1 class="card-title">Calcular Metragem</h1>
+
+    <!-- CALCULADORA DE METRAGEM -->
+    <div class="calculadora">
+
+    <!-- Largura -->
+    <label>Largura (metros)</label>
+    <input type="number" placeholder="Ex: 10" id="largura">
+
+    <!-- Profundidade -->
+    <label>Profundidade (metros)</label>
+    <input type="number" placeholder="Ex: 20" id="profundidade">
+
+    <!-- Checkbox para altura -->
+    <label>
+        Incluir altura? <input type="checkbox" id="incluirAltura" onclick="toggleAltura()">
+    </label>
+
+    <!-- Altura (escondida inicialmente) -->
+    <div id="alturaGroup" style="display: none;">
+        <label>Altura (metros)</label>
+        <input type="number" placeholder="Ex: 3" id="altura">
+    </div>
+
+    <button onclick="calcularEspaco()">Calcular</button>
+    </div>
+
+    <div class="resultado" id="resultado"></div>
+</div>
+
+    <div class="card">
+    <h1 class="card-title">Calcular Preço por m²/m³</h1>
+
+    <!-- CALCULADORA DE PREÇO -->
+    <div class="calculadora">
+
+    <!-- Preço total -->
+    <label>Preço total (R$)</label>
+    <input type="number" placeholder="Ex: 500000" id="precoTotal">
+
+    <!-- Largura -->
+    <label>Largura (metros)</label>
+    <input type="number" placeholder="Ex: 10" id="larguraPreco">
+
+    <!-- Profundidade -->
+    <label>Profundidade (metros)</label>
+    <input type="number" placeholder="Ex: 20" id="profundidadePreco">
+
+    <!-- Checkbox para altura -->
+    <label>
+        Incluir altura? <input type="checkbox" id="incluirAlturaPreco" onclick="toggleAlturaPreco()">
+    </label>
+
+    <!-- Altura (escondida inicialmente) -->
+    <div id="alturaGroupPreco" style="display: none;">
+        <label>Altura (metros)</label>
+        <input type="number" placeholder="Ex: 3" id="alturaPreco">
+    </div>
+
+    <button onclick="calcularPreco()">Calcular</button>
+    </div>
+
+    <div class="resultado" id="resultadoPreco"></div>
+</div>
+
+</div>
+
+<section class="seo">
+    <h2>Como calcular a metragem e preço?</h2>
+    <p>
+        Use a calculadora de metragem para calcular área quadrada ou volume cúbico de terrenos, casas ou espaços. Na calculadora de preço, insira o preço total e dimensões para descobrir o valor por m² ou m³.
+    </p>
+</section>
+
+<script src="espaco.js"></script>
+</body>
+</html>
+

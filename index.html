@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora de Taxa de Juros</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="menu">
+    <a href="index.html">Taxa de Juros</a>
+    <a href="emprestimo.html">Empréstimo Pessoal</a>
+    <a href="espaco.html">Espaço</a>
+</nav>
+
+<div class="container">
+    <h1 class="page-title">Calculadora de Taxa de Juros</h1>
+    
+    <div class="page-center">
+
+    <div class="card">
+    <h1 class="card-title">Calcular Taxa de Juros</h1>
+
+    <!-- CALCULADORA -->
+    <div class="calculadora">
+
+    <!-- Valor inicial do empréstimo -->
+    <label>Valor do empréstimo inicial (R$)</label>
+    <input type="number" placeholder="Ex: 10000" id="valor">
+
+    <!-- Valor da parcela -->
+    <label>Valor da parcela (R$)</label>
+    <input type="number" placeholder="Ex: 500" id="parcela">
+
+    <!-- Prazo -->
+    <label>Prazo</label>
+    <div class="row">
+        <input type="number" placeholder="Ex: 24" id="prazo">
+        <select id="tipoPrazo">
+        <option value="meses">Meses</option>
+        </select>
+    </div>
+
+    <button onclick="calcularTaxaJuros()">Calcular Taxa</button>
+    </div>
+</div>
+
+    <div class="resultado" id="resultado"></div>
+
+</div>
+
+<section class="seo">
+    <h2>Como calcular a taxa de juros?</h2>
+    <p>
+        Insira o valor do empréstimo, o valor da parcela mensal e o prazo em meses para descobrir a taxa de juros implícita mensal e anual, baseada no sistema PRICE usado pelos bancos.
+    </p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
